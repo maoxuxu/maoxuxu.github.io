@@ -4,16 +4,6 @@
 
 <h3><span style="font-size:1.5em;">🏅</span> <strong>Published</strong></h3>
 <br>
-<!-- 第一个论文条目 -->
-<div style="display: flex; align-items: flex-start; margin-bottom: 20px;">
-  <img src="images/paper13.jpg" alt="YanxuMao2026-ACL" style="width: 400px; height: 200px; margin-right: 50px; border-radius: 5px;" />
-  <div>
-    <strong>Yanxu Mao</strong>, Peipei Liu<sup>†</sup>, Tiehan Cui, Congying Liu, Mingzhe Xing, and Datao You.  
-    Stop Fixating on Prompts: Reasoning Hijacking and Constraint Tightening for Red-Teaming LLM Agents.
-    <strong>Proceedings of the 64rd Annual Meeting of the Association for Computational Linguistics.（ACL 2026）</strong>
-    <a href="https://arxiv.org/abs/2604.05549" target="_blank">[Paper]</a>
-  </div>
-</div>
 
 <div style="display: flex; align-items: flex-start; margin-bottom: 20px;">
   <img src="images/paper7.jpg" alt="YanxuMao2025-FromLLMstoMLLMstoAgents" style="width: 400px; height: 200px; margin-right: 50px; border-radius: 5px;" />
@@ -22,6 +12,17 @@
     From LLMs to MLLMs to Agents: A Survey of Emerging Paradigms in Jailbreak Attacks and Defenses within LLM Ecosystem.  
     <strong>ACM Transactions on Knowledge Discovery from Data.（TKDD 2026）</strong>
     <a href="https://arxiv.org/pdf/2506.15170" target="_blank">[Paper]</a>
+  </div>
+</div>
+
+<!-- 第一个论文条目 -->
+<div style="display: flex; align-items: flex-start; margin-bottom: 20px;">
+  <img src="images/paper13.jpg" alt="YanxuMao2026-ACL" style="width: 400px; height: 200px; margin-right: 50px; border-radius: 5px;" />
+  <div>
+    <strong>Yanxu Mao</strong>, Peipei Liu<sup>†</sup>, Tiehan Cui, Congying Liu, Mingzhe Xing, and Datao You.  
+    Stop Fixating on Prompts: Reasoning Hijacking and Constraint Tightening for Red-Teaming LLM Agents.
+    <strong>Proceedings of the 64rd Annual Meeting of the Association for Computational Linguistics.（ACL 2026）</strong>
+    <a href="https://arxiv.org/abs/2604.05549" target="_blank">[Paper]</a>
   </div>
 </div>
 
