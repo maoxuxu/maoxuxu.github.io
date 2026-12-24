@@ -16,12 +16,12 @@
 <br>
 <!-- I’m a graduate student at School of Computer Science, Shanghai Jiao Tong University.  -->
 My research focuses on NLP, including Document-level Relation Extraction (DocRE), Dialog-based Aspect Sentiment Questioning (DiaASQ), Named Entity Recognition (NER), and Text Classification (TC). In addition, my work involves Large Language Models (LLMs), Multimodal Large Language Models (MLLMs), and intelligent agents, with a particular emphasis on security analysis, specifically Jailbreaking techniques.
-<br><br>
+<br>
 <b>Note:</b> For a more comprehensive and up-to-date description of our work, please refer to the corresponding <b>arXiv</b> versions of our papers, which may include additional details, and updates. If you have any questions or encounter any issues regarding our work, please feel free to contact me via email.
 
 <br>
-<br>
 <b>Contact:</b> maoxuxu666 [AT] 163.com
+<br>
 <!-- <br> -->
 
 <!-- #### Education -->
