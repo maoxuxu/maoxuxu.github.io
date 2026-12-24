@@ -11,7 +11,7 @@
     <strong>Yanxu Mao</strong>, Peipei Liu<sup>†</sup>, Tiehan Cui, Congying Liu, Mingzhe Xing, and Datao You.  
     Stop Fixating on Prompts: Reasoning Hijacking and Constraint Tightening for Red-Teaming LLM Agents.
     <strong>Proceedings of the 64rd Annual Meeting of the Association for Computational Linguistics.（ACL 2026）</strong>
-    <a href="https://aclanthology.org/2026.acl-long.1197/" target="_blank">[Paper]</a>
+    <a href="https://arxiv.org/abs/2604.05549" target="_blank">[Paper]</a>
   </div>
 </div>
 
