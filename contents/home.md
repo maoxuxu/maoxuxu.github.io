@@ -20,7 +20,7 @@ My research focuses on NLP, including Document-level Relation Extraction (DocRE)
 <b>Note:</b> For a more comprehensive and up-to-date description of our work, please refer to the corresponding <b>arXiv</b> versions of our papers, which may include additional details, and updates. If you have any questions or encounter any issues regarding our work, please feel free to contact me via email.
 <br><br>
 <b>Contact:</b> maoxuxu666 [AT] 163.com
-
+<br>
 <!-- #### Education -->
 <!-- M.E., School of Computer Science, Shanghai Jiao Tong University, (expected). -->
 <!-- M.E., Network and Information Security, Henan University, 2023—2026 (expected). -->
